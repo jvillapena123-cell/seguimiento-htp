@@ -215,6 +215,14 @@ service cloud.firestore {
       allow delete: if isAdmin();
     }
 
+    // Simulador de camiones chancha-CBB (página /simulador-cbb): escenarios guardados.
+    match /simulador_cbb/{id} {
+      allow read:   if canRead();
+      allow create: if canWrite() && request.resource.data.creadoPorCorreo == email();
+      allow update: if false;
+      allow delete: if isAdmin() || (canWrite() && resource.data.creadoPorCorreo == email());
+    }
+
     // Archivos de evidencia (guardados dentro de Firestore)
     match /evidencias/{id} {
       allow read:   if canRead() || isJefe();
