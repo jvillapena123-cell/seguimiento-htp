@@ -10,7 +10,7 @@ Se publica gratis con **GitHub Pages**. Los datos, los usuarios y las evidencias
 | `index.html` | La aplicación completa |
 | `firebase-config.js` | Datos de conexión a su proyecto Firebase (hay que completarlo) |
 | `firestore.rules` | Reglas de seguridad que se pegan en Firebase |
-| `simulador-cbb/` | Simulador del ciclo de camiones chancha de acopio a CBB, con un video por etapa. Guarda escenarios en la colección `simulador_cbb` |
+| `simulador-cbb/` | Simulador del ciclo de camiones cancha de acopio a CBB, con un video por etapa. Guarda escenarios en la colección `simulador_cbb` |
 
 ## Paso 1 · Crear el proyecto en Firebase
 
